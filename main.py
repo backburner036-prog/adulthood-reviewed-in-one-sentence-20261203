@@ -4,6 +4,8 @@
 Prints one sentence, in the voice of a product review of being an adult:
 the emergency contact, the plumber's first call, and the adult saying
 "we have food at home" — nobody asked, nobody trained me.
+
+Deterministic: same input file always produces the same bytes out.
 """
 
 import os
